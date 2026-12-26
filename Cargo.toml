@@ -1,0 +1,16 @@
+[package]
+name = "student-study-hub"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "منصة مذاكرة الطالب — offline student study hub CLI in Rust: subjects, spaced-repetition flashcards (SM-2), study statistics, exam revision planner, GPA calculator and Pomodoro timer. Zero external crates."
+authors = ["Osama Onour"]
+readme = "README.md"
+keywords = ["education", "flashcards", "spaced-repetition", "study", "arabic"]
+categories = ["command-line-utilities"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
